@@ -26,7 +26,7 @@ export default function ProtectedLayout({ children }) {
     <div className="min-h-screen flex flex-col md:flex-row bg-slate-50">
       <Sidebar user={user} />
       <main className="flex-1 p-4 md:p-8 overflow-y-auto">{children}</main>
-      <HrChatbot />
+      {/* <HrChatbot /> */}
     </div>
   );
 }
